@@ -1,0 +1,92 @@
+body{
+    background-color: #001c6c;
+    color: white;
+}
+
+header{
+    text-align: center;
+    font-size: 60px;
+    border-radius: 50px;
+    background-color: #0c004f;
+    padding: 20px;
+}
+
+.AppList{
+    text-align: left;
+    font-size: 30px;
+    border-radius: 50px;
+    background-color: #0c004f;
+    margin: 20px 0px;
+    padding: 20px;
+}
+
+.btn{
+    border-radius: 50px;
+    background: linear-gradient(45deg, #55c1ff, #112632);
+    color: white;
+    border: 3px solid white;
+    width: 250px;
+    height: 40px;
+    font-size: 20px;
+    margin: 30px 0px 0px 0px;
+    cursor: pointer;
+}
+
+.individualApp{
+    border-radius: 20px;
+    margin: 10px 30px;
+    background-color: #030032;
+    padding: 20px;
+}
+
+footer{
+    padding: 10px;
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    background: linear-gradient(45deg, #000000, #000536, #120038, #8c8c8c);
+    border-radius: 50px;
+}
+
+.List{
+    background-color: #0c004f;
+    border-radius: 20px;
+    padding: 20px 30px;
+    margin: 20px 0px;
+}
+
+.headings{
+    text-align: center;
+    border-radius: 30px;
+    background-color: #060436;
+    padding: 20px;
+    font-size: 30px;
+}
+
+.img{
+    border-radius: 35px;
+    width: 30%;
+    margin: 0px 1%;
+}
+
+.glow-btn{
+    width: 250px;
+    height: 40px;
+    border: 4px solid white;
+    border-radius: 50px;
+    box-shadow: 0px 0px 30px white;
+    background: linear-gradient(45deg, #000000, #474747, #8c8c8c);
+    color: white;
+    font-size: 20px;
+    margin: 30px 0px 15px 0px;
+    cursor: pointer;
+}
+
+.details{
+    border-radius: 35px;
+    color: white;
+    font-size: 25px;
+    background-color: #030526;
+    padding: 15px 15px;
+    margin: 10px 10px;
+}
